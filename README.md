@@ -2,10 +2,6 @@
 
 A 4-DOF robotic arm controlled in real time with a PS4 DualShock controller, using an Arduino Uno and servo motors.
 
-## Demo
-
-> *(Add a GIF or photo of the arm here)*
-
 ## Hardware
 
 | Component | Details |
